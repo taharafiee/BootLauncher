@@ -1,0 +1,14 @@
+# Secrets
+keystore.properties
+app/keystore/
+**/*.jks
+**/*.keystore
+
+# Gradle / Android
+.gradle/
+**/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
